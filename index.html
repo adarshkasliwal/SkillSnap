@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SkillSnap — Personal Skill Analytics Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>SkillSnap</h1>
+      <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="skills.html">Manage Skills</a>
+        <a href="about.html">About</a>
+        <button id="themeToggle" class="theme-btn">Toggle Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Your Skill Snapshot</h2>
+      <canvas id="skillChart" width="600" height="320"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Skill Progress</h2>
+      <div id="progressList" class="progress-list"></div>
+    </section>
+
+    <section class="card">
+      <h2>Add New Skill</h2>
+      <form id="addSkillForm" class="form-inline">
+        <input id="skillName" placeholder="Skill name (e.g., JavaScript)" required />
+        <input id="skillPct" type="number" min="0" max="100" placeholder="Percentage" required />
+        <button type="submit">Add Skill</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>Made by Adarsh — SkillSnap</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

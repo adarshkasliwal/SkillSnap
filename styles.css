@@ -1,0 +1,34 @@
+:root{
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --text:#112;
+  --muted:#556;
+  --accent:#4f46e5;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; background:var(--bg); color:var(--text); -webkit-font-smoothing:antialiased;}
+.container{max-width:980px; margin:0 auto; padding:24px;}
+.site-header{background:transparent; padding:18px 0;}
+.site-header .container{display:flex; gap:12px; align-items:center; justify-content:space-between;}
+.site-header h1{margin:0; font-size:20px; letter-spacing:0.6px;}
+.site-header nav a{margin-right:12px; text-decoration:none; color:var(--muted);}
+.site-header nav a:hover{color:var(--text)}
+.theme-btn{background:transparent; border:1px solid var(--muted); padding:6px 10px; border-radius:8px; cursor:pointer;}
+
+.card{background:var(--card); padding:18px; border-radius:12px; box-shadow:0 6px 18px rgba(16,24,40,0.06); margin-bottom:18px;}
+.progress-list{display:flex; flex-direction:column; gap:12px;}
+.progress{display:flex; align-items:center; gap:12px;}
+.progress .meta{width:160px;}
+.progress .bar{flex:1; background:#eef2ff; height:14px; border-radius:12px; overflow:hidden; position:relative;}
+.progress .fill{height:100%; width:0%; background:linear-gradient(90deg,var(--accent), #a78bfa); border-radius:12px; transition:width 700ms ease;}
+.progress .pct{width:56px; text-align:right; color:var(--muted);}
+
+.form-inline{display:flex; gap:8px; align-items:center;}
+.form-inline input{padding:8px 10px; border-radius:8px; border:1px solid #e6e9ef; min-width:0;}
+.form-inline button{background:var(--accent); color:#fff; border:none; padding:8px 12px; border-radius:8px; cursor:pointer;}
+
+.site-footer{padding:12px 0; text-align:center; color:var(--muted); font-size:13px;}
+
+/* Dark mode */
+body.dark{--bg:#0b1020; --card:#0f1724; --text:#e6eef8; --muted:#9aa6c0; --accent:#60a5fa;}
+@media(max-width:640px){ .site-header .container{flex-direction:column; align-items:flex-start} .form-inline{flex-direction:column; align-items:stretch} }
